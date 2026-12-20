@@ -34,9 +34,6 @@ git commit -m "InfoUMKM: initial app"
 git push origin main
 ```
 
-Repo Kahlz/InfoUMKM sudah punya auto Pages action di setiap push.
-Setelah deploy, akses: `https://kahlz.github.io/InfoUMKM`
-
 ## Struktur
 
 ```
